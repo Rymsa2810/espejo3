@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pantalla Interactiva - Publicidad + Detección</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- MODO PUBLICIDAD -->
+  <div id="publicidad">
+    <img id="mediaDisplay" alt="Publicidad" />
+  </div>
+
+  <!-- MODO DETECCIÓN -->
+  <div id="camara" class="oculto">
+    <video id="videoCamara" autoplay playsinline muted></video>
+    <canvas id="canvasSalida"></canvas>
+    <div id="mensaje" class="mensaje"></div>
+  </div>
+
+  <!-- MediaPipe -->
+  <script src="https://cdn.jsdelivr.net/npm/@mediapipe/face_detection"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@mediapipe/drawing_utils"></script>
+
+  <!-- Script principal -->
+  <script src="script.js"></script>
+</body>
+</html>

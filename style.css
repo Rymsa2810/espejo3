@@ -1,0 +1,50 @@
+body {
+  margin: 0;
+  background-color: black;
+  overflow: hidden;
+  font-family: 'Arial', sans-serif;
+  color: white;
+}
+
+#publicidad, #camara {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100vw; height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: black;
+}
+
+#mediaDisplay, #videoCamara, #canvasSalida {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+#canvasSalida {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.oculto {
+  display: none;
+}
+
+.mensaje {
+  position: absolute;
+  bottom: 10%;
+  width: 100%;
+  text-align: center;
+  font-size: 2em;
+  color: #d19a3c;
+  text-shadow: 2px 2px 5px black;
+  animation: fadeIn 1s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
